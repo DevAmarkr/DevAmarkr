@@ -47,8 +47,8 @@ Here is a look at my development analytics, updated in real-time as I push chang
 
 Let's discuss technical architecture, system design, or engineering pipelines:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amarkumar-dev)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amar.kumar@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/amarkr22)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amar.dev2214@gmail.com)
 
 ---
 <p align="right"><i>Profile visitors counter: <img src="https://komarev.com/ghvc/?username=DevAmarkr&label=Views&color=blueviolet&style=flat-square" alt="DevAmarkr profile views" valign="middle"/></i></p>
